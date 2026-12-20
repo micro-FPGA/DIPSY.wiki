@@ -1,0 +1,1 @@
+DIPSY is the name I did give a small DIP-8 sized FPGA Board in 2015.
