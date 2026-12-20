@@ -6,6 +6,8 @@ After DIPSY I did work on project I called DADSON-1. This was supposed to be an 
 
 Zynq based computer is overkill for most dads and childs as well. Solution? The main component of the DADSON should be not the naked FPGA but a DIPSY board. 
 
+In 2027 I developed two DIPSY boards one with Lattice Certus-NX and one with Efinix Trion FPGA. Both boards are in DIP40 format.
+
 
 
 
