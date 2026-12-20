@@ -8,9 +8,11 @@ Want to try it out?
 
 Upload the schematic PDF of your FPGA board and give AI following prompt:
 
-Look at the schematic, check LED and button polarity and implement FPGA code that makes LED lit when button is pressed. Give me VHDL and constraints file.
+Look at the schematic, check LED and button polarity and implement FPGA code that makes LED lit when button is pressed. Give me VHDL and constraints file. 
 
+VHDL is one of the two main HDL Hardware Design Languages, the other is verilog. You can change the prompt for verilog and observe the difference. 
 
+Now this where I do not know if it works, but you can try: ask your AI to generate FPGA project file and download the compiled binary (it is called bitstream). FPGA tools from most FPGA vendors include MCP server interface for AI agents.
 
 
 
